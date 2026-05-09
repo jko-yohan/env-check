@@ -1,0 +1,9 @@
+{
+    "name": "env-check-cli",
+    "version": "1.0.0",
+    "description": "Validate .env files against .env.example and detect potential secrets",
+    "bin": {"env-check": "bin/cli.js"},
+    "author": "jko-yohan",
+    "license": "MIT",
+    "repository": {"type": "git", "url": "https://github.com/jko-yohan/env-check"}
+}
